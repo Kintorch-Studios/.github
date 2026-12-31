@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./brand/KT-Logo-Navy.png">
-    <img alt="Kintorch Studios" src="./brand/KT-Logo-Cream.png" width="416">
-  </picture>
+  <img alt="Kintorch Studios" src="./brand/KT-Banner-Neon.jpg" width="820">
 </p>
 
 <p align="center">We’re a small independent studio in the UK making PC games for Steam.</p>
